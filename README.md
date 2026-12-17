@@ -1,8 +1,15 @@
 ##   🧑‍🦱   About Me
+Konnichiwa, I'm Hafizan!
 
 ###  🗃️   Projects
 
+* **[Malaysia Vehicle Registration & EV Adoption Analysis]()**
+
 ###  🛠️   Tools
+
+* **Language:** SQL, Python
+* **Databases:** PostgreSQL, MySQL
+* **Visualization & Reporting:** Power BI, Microsoft Excel
 
 ### 👋🏻 Connect with Me
 
