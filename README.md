@@ -4,6 +4,8 @@ Konnichiwa, I'm Hafizan!
 ###  🗃️   Projects
 
 * **[Malaysia Vehicle Registration & EV Adoption Analysis]()**
+* **[Restaurant Order & Customer Behavior Analysis]()**
+* **[Interactive Coffee Shop Sales Dashboard]()**
 
 ###  🛠️   Tools
 
