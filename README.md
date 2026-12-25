@@ -3,7 +3,7 @@ Konnichiwa, I'm Hafizan!
 
 ###  🗃️   Projects
 
-* **[Malaysia Vehicle Registration & EV Adoption Analysis]()**
+* **[Mapping Malaysia's EV Transition & Automotive Market Share (2023–2026)](https://github.com/hafizanhassan/Malaysia-EV-Market-Analysis)**
 * **[Restaurant Order & Customer Behavior Analysis]()**
 * **[Interactive Coffee Shop Sales Dashboard]()**
 
