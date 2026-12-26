@@ -5,7 +5,7 @@ Konnichiwa, I'm Hafizan!
 
 * **[Mapping Malaysia's EV Transition & Automotive Market Share (2023–2026)](https://github.com/hafizanhassan/Malaysia-EV-Market-Analysis)**
 * **[Restaurant Order & Customer Behavior Analysis]()**
-* **[Interactive Coffee Shop Sales Dashboard]()**
+* **[Interactive Coffee Shop Sales Dashboard](https://github.com/hafizanhassan/Interactive-Coffee-Shop-Sales-Dashboard)**
 
 ###  🛠️   Tools
 
